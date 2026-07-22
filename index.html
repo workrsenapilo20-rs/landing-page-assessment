@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>SEO Landing Page</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <header class="site-header">
+                <nav class="navbar container">
+                    <a href="#home">
+                        <img src="assets/header-logo.png" alt="Company Logo" width="150" height="50" class="header-logo">
+                    </a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    <a class="btn-primary" href="#contact">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+                </nav>
+            </header>
+            <main>
+                <section id="hero" class="hero-section"> 
+                    <div class="container">
+                        <h1>Welcome to Our <span class="text-highlight">SEO</span> Landing Page</h1>
+                        <p>This is a simple landing page for demonstrating SEO best practices.</p>
+                        <div class="hero-actions">
+                            <a class="btn-primary" href="#contact">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+                            <a class="btn-ghost" href="#services">See services <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </section>
+                <section id="services" class="services-section">
+                    <div class="container">
+                        <span class="eyebrow">Our Services</span>
+                        <h2>What We Offer</h2>
+                        <div class="divider"></div>
+                        <div class="services-grid">
+                            <div class="service-item">
+                                <div class="service-icon">
+                                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                                </div>
+                                <h3>SEO Optimization</h3>
+                                <p>
+                                    Improve search rankings using technical and
+                                    on-page SEO best practices.
+                                </p>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-icon">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+                                <h3>Web Development</h3>
+                                <p>
+                                    Responsive, accessible websites built with clean,
+                                    modern code.
+                                </p>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-icon">
+                                    <i class="fa-solid fa-pen-to-square"></i>
+                                </div>
+                                <h3>Content Marketing</h3>
+                                <p>
+                                    Create engaging content that attracts and retains customers.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="about" class="about-section">
+                    <div class="container">
+                        <div class="about-content">
+                            <span class="eyebrow">About Us</span>
+                            <h2>Lorem Ipsum Sit Met</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                            <a class="btn-primary" href="#contact">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="about-image">
+                            <img src="assets/about-image.jpg" alt="About Us" width="600" height="400">
+                        </div>
+                    </div>
+                </section>
+                <section id="contact" class="contact-section">
+                    <div class="container">
+                        <span class="eyebrow">Contact Us</span>
+                        <h2>Let's work Together</h2>
+                        <div class="divider"></div>
+                        <div class="contact-details">
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <strong>Email:</strong>
+                                        <a href="mailto:hello@landingpage.com">hello@landingpage.com</a>
+                                    </p>
+                                </div>
+
+                                <div class="contact-item">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <strong>Phone:</strong>
+                                        <a href="tel:+1234567890">+1 (234) 567-890</a>
+                                    </p>
+                                </div>
+
+                                <div class="contact-item">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <strong>Address:</strong>
+                                        123 Main Street, Anytown, USA
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="vertical-divider"></div>
+                             <div class="contact-form-wrapper">
+                                <form id="contactForm" novalidate>
+
+                                    <div class="form-group">
+                                        <label for="name">Name</label>
+                                        <input
+                                            type="text"
+                                            id="name"
+                                            name="name"
+                                            placeholder="Enter your name"
+                                        >
+                                        <small class="error"></small>
+                                    </div>
+
+                                    <div class="form-row">
+
+                                        <div class="form-group">
+                                            <label for="email">Email</label>
+                                            <input
+                                                type="email"
+                                                id="email"
+                                                name="email"
+                                                placeholder="Enter your email"
+                                            >
+                                            <small class="error"></small>
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="phone">Phone</label>
+                                            <input
+                                                type="tel"
+                                                id="phone"
+                                                name="phone"
+                                                placeholder="Enter your phone"
+                                            >
+                                            <small class="error"></small>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="message">Message</label>
+                                        <textarea
+                                            id="message"
+                                            name="message"
+                                            rows="5"
+                                            placeholder="Write your message"
+                                        ></textarea>
+                                        <small class="error"></small>
+                                    </div>
+
+                                    <button type="submit" class="btn-primary form-btn">
+                                        Send Message <i class="fa-solid fa-arrow-right"></i>
+                                    </button>
+
+                                    <p id="successMessage"></p>
+
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+            <footer class="site-footer">
+                <div class="container">
+                    <div class="footer-top">
+                        <div>
+                            <a href="#home">
+                                <img src="assets/footer-logo.png" alt="Company Logo" width="150" height="50" class="footer-logo">
+                            </a>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                            <div class="footer-social">
+                                <ul>
+                                    <li>
+                                        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                                            <i class="fa-brands fa-facebook-f"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.twitter.com" target="_blank" aria-label="Twitter">
+                                            <i class="fa-brands fa-x-twitter"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+                                            <i class="fa-brands fa-linkedin-in"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div>
+                            <h3>Quick Links</h3>
+                            <ul class="footer-links">
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Services</h3>
+                            <ul class="footer-links">
+                                <li><a href="#seo">SEO Optimization</a></li>
+                                <li><a href="#content">Content Marketing</a></li>
+                                <li><a href="#analytics">Analytics & Reporting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-bottom">
+                        <p>&copy; 2026 SEO Landing Page. All rights reserved.</p>
+                        <ul>
+                            <li><a href="#privacy">Privacy Policy</a></li>
+                            <li><a href="#terms">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </footer>
+            <script src="script.js"></script>
+        </body>
+</html>
